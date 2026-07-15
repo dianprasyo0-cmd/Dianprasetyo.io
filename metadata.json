@@ -1,0 +1,6 @@
+{
+  "name": "Promo Shopee",
+  "description": "Aplikasi untuk mempromosikan produk Shopee dengan tautan afiliasi, pengelolaan produk lokal, pembuatan konten promo otomatis dengan AI, dan berbagi ke media sosial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
